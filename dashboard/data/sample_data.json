@@ -1,0 +1,467 @@
+{
+  "products": [
+    {
+      "id": "001",
+      "name": "Ácido Sulfúrico",
+      "chemicalFormula": "H₂SO₄",
+      "category": "acid",
+      "quantity": "50",
+      "unit": "kg",
+      "location": "Almacén A, Estante 1",
+      "minStock": "10",
+      "maxStock": "100",
+      "expiryDate": "2024-12-31",
+      "casNumber": "7664-93-9",
+      "observations": "Ácido concentrado al 98%, manejar con equipo de protección personal completo",
+      "status": "in-stock",
+      "createdAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": "002",
+      "name": "Hidróxido de Sodio",
+      "chemicalFormula": "NaOH",
+      "category": "base",
+      "quantity": "5",
+      "unit": "kg",
+      "location": "Almacén B, Estante 2",
+      "minStock": "10",
+      "maxStock": "50",
+      "expiryDate": "2024-03-15",
+      "casNumber": "1310-73-2",
+      "observations": "Base fuerte, almacenar en lugar seco y fresco",
+      "status": "low-stock",
+      "createdAt": "2024-01-14T09:15:00.000Z"
+    },
+    {
+      "id": "003",
+      "name": "Etanol",
+      "chemicalFormula": "C₂H₅OH",
+      "category": "flammable",
+      "quantity": "25",
+      "unit": "L",
+      "location": "Almacén C, Estante 3",
+      "minStock": "5",
+      "maxStock": "100",
+      "expiryDate": "2025-06-30",
+      "casNumber": "64-17-5",
+      "observations": "Inflamable, mantener lejos de fuentes de calor y chispas",
+      "status": "in-stock",
+      "createdAt": "2024-01-13T16:45:00.000Z"
+    },
+    {
+      "id": "004",
+      "name": "Cloruro de Sodio",
+      "chemicalFormula": "NaCl",
+      "category": "base",
+      "quantity": "100",
+      "unit": "kg",
+      "location": "Almacén A, Estante 4",
+      "minStock": "20",
+      "maxStock": "200",
+      "expiryDate": "2025-12-31",
+      "casNumber": "7647-14-5",
+      "observations": "Sal de laboratorio grado analítico",
+      "status": "in-stock",
+      "createdAt": "2024-01-12T11:20:00.000Z"
+    },
+    {
+      "id": "005",
+      "name": "Ácido Nítrico",
+      "chemicalFormula": "HNO₃",
+      "category": "acid",
+      "quantity": "15",
+      "unit": "L",
+      "location": "Almacén D, Estante 1",
+      "minStock": "5",
+      "maxStock": "30",
+      "expiryDate": "2024-02-01",
+      "casNumber": "7697-37-2",
+      "observations": "Ácido oxidante fuerte, almacenar separado de materiales orgánicos",
+      "status": "warning",
+      "createdAt": "2024-01-11T14:30:00.000Z"
+    },
+    {
+      "id": "006",
+      "name": "Peróxido de Hidrógeno",
+      "chemicalFormula": "H₂O₂",
+      "category": "oxidant",
+      "quantity": "8",
+      "unit": "L",
+      "location": "Almacén C, Estante 2",
+      "minStock": "3",
+      "maxStock": "20",
+      "expiryDate": "2024-04-15",
+      "casNumber": "7722-84-1",
+      "observations": "Oxidante fuerte, mantener en envase oscuro y refrigerado",
+      "status": "in-stock",
+      "createdAt": "2024-01-10T08:45:00.000Z"
+    },
+    {
+      "id": "007",
+      "name": "Cloroformo",
+      "chemicalFormula": "CHCl₃",
+      "category": "toxic",
+      "quantity": "2",
+      "unit": "L",
+      "location": "Almacén E, Campana 1",
+      "minStock": "5",
+      "maxStock": "15",
+      "expiryDate": "2024-08-20",
+      "casNumber": "67-66-3",
+      "observations": "Tóxico y carcinógeno, usar solo bajo campana de extracción",
+      "status": "low-stock",
+      "createdAt": "2024-01-09T13:15:00.000Z"
+    },
+    {
+      "id": "008",
+      "name": "Amoníaco",
+      "chemicalFormula": "NH₃",
+      "category": "base",
+      "quantity": "12",
+      "unit": "L",
+      "location": "Almacén F, Estante 1",
+      "minStock": "8",
+      "maxStock": "25",
+      "expiryDate": "2024-10-30",
+      "casNumber": "7664-41-7",
+      "observations": "Gas licuado, almacenar en área bien ventilada",
+      "status": "in-stock",
+      "createdAt": "2024-01-08T10:00:00.000Z"
+    },
+    {
+      "id": "009",
+      "name": "Acetona",
+      "chemicalFormula": "CH₃COCH₃",
+      "category": "flammable",
+      "quantity": "30",
+      "unit": "L",
+      "location": "Almacén C, Estante 4",
+      "minStock": "10",
+      "maxStock": "50",
+      "expiryDate": "2025-03-15",
+      "casNumber": "67-64-1",
+      "observations": "Solvente inflamable, mantener en envase cerrado",
+      "status": "in-stock",
+      "createdAt": "2024-01-07T15:30:00.000Z"
+    },
+    {
+      "id": "010",
+      "name": "Ácido Clorhídrico",
+      "chemicalFormula": "HCl",
+      "category": "acid",
+      "quantity": "20",
+      "unit": "L",
+      "location": "Almacén D, Estante 2",
+      "minStock": "8",
+      "maxStock": "40",
+      "expiryDate": "2024-09-20",
+      "casNumber": "7647-01-0",
+      "observations": "Ácido corrosivo, manejar con guantes y goggles",
+      "status": "in-stock",
+      "createdAt": "2024-01-06T09:45:00.000Z"
+    },
+    {
+      "id": "011",
+      "name": "Dicromato de Potasio",
+      "chemicalFormula": "K₂Cr₂O₇",
+      "category": "toxic",
+      "quantity": "1",
+      "unit": "kg",
+      "location": "Almacén G, Caja segura 1",
+      "minStock": "2",
+      "maxStock": "10",
+      "expiryDate": "2024-12-01",
+      "casNumber": "7778-50-9",
+      "observations": "Cancerígeno, manipular con extremo cuidado",
+      "status": "low-stock",
+      "createdAt": "2024-01-05T14:20:00.000Z"
+    },
+    {
+      "id": "012",
+      "name": "Sulfato de Cobre (II)",
+      "chemicalFormula": "CuSO₄",
+      "category": "toxic",
+      "quantity": "25",
+      "unit": "kg",
+      "location": "Almacén B, Estante 3",
+      "minStock": "10",
+      "maxStock": "50",
+      "expiryDate": "2025-11-15",
+      "casNumber": "7758-98-7",
+      "observations": "Tóxico si se ingiere, evitar contacto con piel y ojos",
+      "status": "in-stock",
+      "createdAt": "2024-01-04T11:10:00.000Z"
+    },
+    {
+      "id": "013",
+      "name": "Metanol",
+      "chemicalFormula": "CH₃OH",
+      "category": "flammable",
+      "quantity": "18",
+      "unit": "L",
+      "location": "Almacén C, Estante 5",
+      "minStock": "6",
+      "maxStock": "30",
+      "expiryDate": "2024-07-25",
+      "casNumber": "67-56-1",
+      "observations": "Inflamable y tóxico, evitar inhalación de vapores",
+      "status": "in-stock",
+      "createdAt": "2024-01-03T16:40:00.000Z"
+    },
+    {
+      "id": "014",
+      "name": "Carbonato de Calcio",
+      "chemicalFormula": "CaCO₃",
+      "category": "base",
+      "quantity": "50",
+      "unit": "kg",
+      "location": "Almacén H, Estante 1",
+      "minStock": "15",
+      "maxStock": "100",
+      "expiryDate": "2026-01-31",
+      "casNumber": "471-34-1",
+      "observations": "Polvo fino, evitar inhalación",
+      "status": "in-stock",
+      "createdAt": "2024-01-02T08:30:00.000Z"
+    },
+    {
+      "id": "015",
+      "name": "Bromo",
+      "chemicalFormula": "Br₂",
+      "category": "corrosive",
+      "quantity": "0",
+      "unit": "L",
+      "location": "Almacén I, Refrigerador",
+      "minStock": "1",
+      "maxStock": "5",
+      "expiryDate": "2024-05-10",
+      "casNumber": "7726-95-6",
+      "observations": "Líquido corrosivo y volátil, almacenar refrigerado",
+      "status": "out-stock",
+      "createdAt": "2024-01-01T12:50:00.000Z"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC001",
+      "date": "2024-01-15T09:30:00.000Z",
+      "type": "spill",
+      "severity": "medium",
+      "description": "Derrame pequeño de ácido sulfúrico en el área de transferencia. Contenido inmediatamente con material absorbente neutralizante. No se reportaron heridos. Área limpiada y ventilada.",
+      "reportedBy": "Juan Pérez",
+      "status": "resolved",
+      "createdAt": "2024-01-15T09:45:00.000Z",
+      "resolvedAt": "2024-01-15T10:15:00.000Z"
+    },
+    {
+      "id": "INC002",
+      "date": "2024-01-12T14:20:00.000Z",
+      "type": "exposure",
+      "severity": "low",
+      "description": "Exposición menor a vapores de amoníaco. Personal afectado se retiró del área, recibió primeros auxilios y fue evaluado por médico. No se requirió hospitalización.",
+      "reportedBy": "María García",
+      "status": "resolved",
+      "createdAt": "2024-01-12T14:35:00.000Z",
+      "resolvedAt": "2024-01-12T16:00:00.000Z"
+    },
+    {
+      "id": "INC003",
+      "date": "2024-01-10T11:15:00.000Z",
+      "type": "leak",
+      "severity": "high",
+      "description": "Fuga detectada en tanque de almacenamiento de peróxido de hidrógeno. Activado protocolo de emergencia. Área evacuada y contenida. Equipo de respuesta química en camino.",
+      "reportedBy": "Carlos López",
+      "status": "open",
+      "createdAt": "2024-01-10T11:30:00.000Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "ALERT001",
+      "type": "expiry",
+      "productId": "005",
+      "title": "Producto por vencer: Ácido Nítrico",
+      "description": "El producto Ácido Nítrico (ID: 005) vencerá el 2024-02-01 en 17 días",
+      "severity": "warning",
+      "status": "active",
+      "createdAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "ALERT002",
+      "type": "stock",
+      "productId": "002",
+      "title": "Stock bajo: Hidróxido de Sodio",
+      "description": "El producto Hidróxido de Sodio (ID: 002) tiene 5 kg, por debajo del mínimo de 10 kg",
+      "severity": "warning",
+      "status": "active",
+      "createdAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "ALERT003",
+      "type": "stock",
+      "productId": "007",
+      "title": "Stock crítico: Cloroformo",
+      "description": "El producto Cloroformo (ID: 007) tiene 2 L, por debajo del mínimo de 5 L",
+      "severity": "high",
+      "status": "active",
+      "createdAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "ALERT004",
+      "type": "emergency",
+      "incidentId": "INC003",
+      "title": "Emergencia: Fuga de Peróxido de Hidrógeno",
+      "description": "Fuga detectada en tanque de almacenamiento. Evacuar área inmediatamente",
+      "severity": "critical",
+      "status": "active",
+      "createdAt": "2024-01-10T11:30:00.000Z"
+    },
+    {
+      "id": "ALERT005",
+      "type": "stock",
+      "productId": "015",
+      "title": "Sin stock: Bromo",
+      "description": "El producto Bromo (ID: 015) está agotado. Requiere reabastecimiento urgente",
+      "severity": "high",
+      "status": "active",
+      "createdAt": "2024-01-15T00:00:00.000Z"
+    }
+  ],
+  "movements": [
+    {
+      "id": "MOV001",
+      "productId": "001",
+      "type": "ingress",
+      "quantity": 10,
+      "unit": "kg",
+      "date": "2024-01-15T10:30:00.000Z",
+      "reason": "Reabastecimiento semanal",
+      "performedBy": "Juan Pérez",
+      "notes": "Material recibido en buenas condiciones"
+    },
+    {
+      "id": "MOV002",
+      "productId": "002",
+      "type": "egress",
+      "quantity": 3,
+      "unit": "kg",
+      "date": "2024-01-14T09:15:00.000Z",
+      "reason": "Producción lote 2024-01-A",
+      "performedBy": "María García",
+      "notes": "Retirado para síntesis química"
+    },
+    {
+      "id": "MOV003",
+      "productId": "003",
+      "type": "ingress",
+      "quantity": 15,
+      "unit": "L",
+      "date": "2024-01-13T16:45:00.000Z",
+      "reason": "Compra mensual",
+      "performedBy": "Carlos López",
+      "notes": "Certificado de calidad adjuntado"
+    },
+    {
+      "id": "MOV004",
+      "productId": "004",
+      "type": "egress",
+      "quantity": 5,
+      "unit": "kg",
+      "date": "2024-01-12T11:20:00.000Z",
+      "reason": "Preparación soluciones buffer",
+      "performedBy": "Ana Martínez",
+      "notes": "Solución preparada correctamente"
+    },
+    {
+      "id": "MOV005",
+      "productId": "006",
+      "type": "ingress",
+      "quantity": 8,
+      "unit": "L",
+      "date": "2024-01-10T08:45:00.000Z",
+      "reason": "Reemplazo stock",
+      "performedBy": "Roberto Sánchez",
+      "notes": "Refrigerado inmediatamente"
+    }
+  ],
+  "safetyDataSheets": [
+    {
+      "id": "SDS001",
+      "productId": "001",
+      "fileName": "H2SO4_SDS_2023.pdf",
+      "uploadDate": "2023-12-01T10:00:00.000Z",
+      "version": "2023.1",
+      "language": "es"
+    },
+    {
+      "id": "SDS002",
+      "productId": "002",
+      "fileName": "NaOH_SDS_2023.pdf",
+      "uploadDate": "2023-11-15T14:30:00.000Z",
+      "version": "2023.2",
+      "language": "es"
+    },
+    {
+      "id": "SDS003",
+      "productId": "003",
+      "fileName": "Ethanol_SDS_2023.pdf",
+      "uploadDate": "2023-10-20T09:15:00.000Z",
+      "version": "2023.1",
+      "language": "es"
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "id": "CONTACT001",
+      "type": "emergency",
+      "name": "Servicios de Emergencia",
+      "phone": "911",
+      "description": "Emergencias médicas, policiales y de bomberos"
+    },
+    {
+      "id": "CONTACT002",
+      "type": "hospital",
+      "name": "Hospital Regional",
+      "phone": "555-0123",
+      "description": "Centro médico más cercano con servicio de toxicología"
+    },
+    {
+      "id": "CONTACT003",
+      "type": "fire",
+      "name": "Cuerpo de Bomberos Químicos",
+      "phone": "555-0456",
+      "description": "Especialistas en incendios químicos"
+    },
+    {
+      "id": "CONTACT004",
+      "type": "toxicology",
+      "name": "Centro de Toxicología",
+      "phone": "555-0789",
+      "description": "Asesoramiento médico toxicológico 24/7"
+    },
+    {
+      "id": "CONTACT005",
+      "type": "supplier",
+      "name": "Proveedora Química SA",
+      "phone": "555-1111",
+      "description": "Proveedor principal de productos químicos"
+    }
+  ],
+  "config": {
+    "alertThresholds": {
+      "expiryDays": 30,
+      "lowStockPercentage": 20,
+      "criticalStockPercentage": 10
+    },
+    "notifications": {
+      "email": "admin@empresa.com",
+      "frequency": "daily",
+      "enabled": true
+    },
+    "system": {
+      "version": "1.0.0",
+      "lastBackup": "2024-01-15T00:00:00.000Z",
+      "timezone": "America/Mexico_City"
+    }
+  }
+}

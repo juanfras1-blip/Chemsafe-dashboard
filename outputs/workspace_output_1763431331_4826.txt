@@ -1,0 +1,8 @@
+[master (root-commit) 7ae90ad] Initial commit - Chemical Warehouse Dashboard v1.0
+ 6 files changed, 3134 insertions(+)
+ create mode 100644 dashboard/README.md
+ create mode 100644 dashboard/css/styles.css
+ create mode 100644 dashboard/data/sample_data.json
+ create mode 100644 dashboard/docs/manual_usuario.md
+ create mode 100644 dashboard/index.html
+ create mode 100644 dashboard/js/dashboard.js

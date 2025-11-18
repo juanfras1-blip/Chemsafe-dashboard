@@ -1,0 +1,10 @@
+[master 21285b1] ChemSafe Dashboard v1.0 - Production Ready - Complete chemical warehouse management system with inventory, safety, reports, and alerts modules
+ 8 files changed, 1308 insertions(+)
+ create mode 100644 dashboard/.github/workflows/deploy.yml
+ create mode 100644 dashboard/CNAME
+ create mode 100644 dashboard/DEPLOYMENT.md
+ create mode 100644 dashboard/DEPLOY_GUIDE.md
+ create mode 100644 dashboard/manifest.json
+ create mode 100644 dashboard/performance.html
+ create mode 100644 dashboard/sitemap.xml
+ create mode 100644 dashboard/sw.js

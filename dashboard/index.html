@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Gestión Almacén Productos Químicos</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="chemical-icon">
+                    <i class="fas fa-flask"></i>
+                </div>
+                <h1>ChemSafe Dashboard</h1>
+            </div>
+            <div class="user-info">
+                <div class="notification-badge">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-count">3</span>
+                </div>
+                <div class="user-profile">
+                    <i class="fas fa-user"></i>
+                    <span>Admin</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigation -->
+        <nav>
+            <div class="nav-tabs">
+                <button class="nav-tab active" data-tab="dashboard">
+                    <i class="fas fa-tachometer-alt"></i> Panel Principal
+                </button>
+                <button class="nav-tab" data-tab="inventory">
+                    <i class="fas fa-boxes"></i> Inventario
+                </button>
+                <button class="nav-tab" data-tab="safety">
+                    <i class="fas fa-shield-alt"></i> Seguridad
+                </button>
+                <button class="nav-tab" data-tab="reports">
+                    <i class="fas fa-chart-bar"></i> Reportes
+                </button>
+                <button class="nav-tab" data-tab="alerts">
+                    <i class="fas fa-exclamation-triangle"></i> Alertas
+                </button>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Dashboard Tab -->
+            <div class="tab-content active" id="dashboard">
+                <h2>Panel Principal</h2>
+                
+                <!-- Statistics Grid -->
+                <div class="dashboard-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">247</div>
+                        <div class="stat-label">Total Productos</div>
+                    </div>
+                    <div class="stat-card success">
+                        <div class="stat-number">189</div>
+                        <div class="stat-label">En Stock</div>
+                    </div>
+                    <div class="stat-card warning">
+                        <div class="stat-number">23</div>
+                        <div class="stat-label">Stock Bajo</div>
+                    </div>
+                    <div class="stat-card danger">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">Por Vencer</div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="chart-container">
+                    <div class="chart-placeholder">
+                        <i class="fas fa-chart-pie fa-3x"></i>
+                        <p>Distribución de Productos por Categoría</p>
+                    </div>
+                </div>
+
+                <!-- Recent Activities -->
+                <h3>Actividades Recientes</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Producto</th>
+                                <th>Acción</th>
+                                <th>Usuario</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2024-01-15 10:30</td>
+                                <td>Ácido Sulfúrico</td>
+                                <td>Ingreso</td>
+                                <td>Juan Pérez</td>
+                            </tr>
+                            <tr>
+                                <td>2024-01-15 09:15</td>
+                                <td>Hidróxido de Sodio</td>
+                                <td>Salida</td>
+                                <td>María García</td>
+                            </tr>
+                            <tr>
+                                <td>2024-01-14 16:45</td>
+                                <td>Cloruro de Sodio</td>
+                                <td>Ingreso</td>
+                                <td>Carlos López</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Inventory Tab -->
+            <div class="tab-content" id="inventory">
+                <h2>Gestión de Inventario</h2>
+                
+                <!-- Add Product Form -->
+                <div class="form-section">
+                    <h3>Agregar Nuevo Producto</h3>
+                    <form id="addProductForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="productName">Nombre del Producto</label>
+                                <input type="text" id="productName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="chemicalFormula">Fórmula Química</label>
+                                <input type="text" id="chemicalFormula">
+                            </div>
+                            <div class="form-group">
+                                <label for="category">Categoría</label>
+                                <select id="category" required>
+                                    <option value="">Seleccionar...</option>
+                                    <option value="acid">Ácido</option>
+                                    <option value="base">Base</option>
+                                    <option value="oxidant">Oxidante</option>
+                                    <option value="flammable">Inflamable</option>
+                                    <option value="toxic">Tóxico</option>
+                                    <option value="corrosive">Corrosivo</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="quantity">Cantidad</label>
+                                <input type="number" id="quantity" min="0" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="unit">Unidad</label>
+                                <select id="unit" required>
+                                    <option value="kg">Kilogramos</option>
+                                    <option value="l">Litros</option>
+                                    <option value="g">Gramos</option>
+                                    <option value="ml">Mililitros</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Ubicación</label>
+                                <input type="text" id="location" placeholder="Ej: Almacén A, Estantería 3">
+                            </div>
+                            <div class="form-group">
+                                <label for="minStock">Stock Mínimo</label>
+                                <input type="number" id="minStock" min="0">
+                            </div>
+                            <div class="form-group">
+                                <label for="maxStock">Stock Máximo</label>
+                                <input type="number" id="maxStock" min="0">
+                            </div>
+                            <div class="form-group">
+                                <label for="expiryDate">Fecha de Vencimiento</label>
+                                <input type="date" id="expiryDate">
+                            </div>
+                            <div class="form-group">
+                                <label for="casNumber">Número CAS</label>
+                                <input type="text" id="casNumber" placeholder="Ej: 7732-18-5">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="observations">Observaciones</label>
+                            <textarea id="observations" rows="3"></textarea>
+                        </div>
+                        <div class="btn-group">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-plus"></i> Agregar Producto
+                            </button>
+                            <button type="reset" class="btn">
+                                <i class="fas fa-undo"></i> Limpiar
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Search and Filters -->
+                <div class="search-filters">
+                    <div class="search-box">
+                        <input type="text" id="searchProduct" placeholder="Buscar producto...">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+                    <select class="filter-select" id="filterCategory">
+                        <option value="">Todas las categorías</option>
+                        <option value="acid">Ácido</option>
+                        <option value="base">Base</option>
+                        <option value="oxidant">Oxidante</option>
+                        <option value="flammable">Inflamable</option>
+                        <option value="toxic">Tóxico</option>
+                        <option value="corrosive">Corrosivo</option>
+                    </select>
+                    <select class="filter-select" id="filterStatus">
+                        <option value="">Todos los estados</option>
+                        <option value="in-stock">En Stock</option>
+                        <option value="low-stock">Stock Bajo</option>
+                        <option value="out-stock">Sin Stock</option>
+                        <option value="expired">Vencido</option>
+                    </select>
+                </div>
+
+                <!-- Products Table -->
+                <div class="table-container">
+                    <table id="productsTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Producto</th>
+                                <th>Fórmula</th>
+                                <th>Categoría</th>
+                                <th>Cantidad</th>
+                                <th>Ubicación</th>
+                                <th>Vencimiento</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>001</td>
+                                <td>Ácido Sulfúrico</td>
+                                <td>H₂SO₄</td>
+                                <td><span class="chemical-category category-acid">Ácido</span></td>
+                                <td>50 kg</td>
+                                <td>Almacén A, Estante 1</td>
+                                <td>2024-12-31</td>
+                                <td><span class="status-badge status-in-stock">En Stock</span></td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="btn btn-small btn-primary">Editar</button>
+                                        <button class="btn btn-small btn-danger">Eliminar</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>002</td>
+                                <td>Hidróxido de Sodio</td>
+                                <td>NaOH</td>
+                                <td><span class="chemical-category category-base">Base</span></td>
+                                <td>5 kg</td>
+                                <td>Almacén B, Estante 2</td>
+                                <td>2024-03-15</td>
+                                <td><span class="status-badge status-low-stock">Stock Bajo</span></td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="btn btn-small btn-primary">Editar</button>
+                                        <button class="btn btn-small btn-danger">Eliminar</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>003</td>
+                                <td>Etanol</td>
+                                <td>C₂H₅OH</td>
+                                <td><span class="chemical-category category-flammable">Inflamable</span></td>
+                                <td>25 L</td>
+                                <td>Almacén C, Estante 3</td>
+                                <td>2025-06-30</td>
+                                <td><span class="status-badge status-in-stock">En Stock</span></td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="btn btn-small btn-primary">Editar</button>
+                                        <button class="btn btn-small btn-danger">Eliminar</button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Safety Tab -->
+            <div class="tab-content" id="safety">
+                <h2>Seguridad y Hojas de Datos</h2>
+                
+                <!-- Safety Data Sheets Section -->
+                <div class="form-section">
+                    <h3>Gestión de Hojas de Datos de Seguridad (HDS)</h3>
+                    <div class="btn-group">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-upload"></i> Subir HDS
+                        </button>
+                        <button class="btn btn-success">
+                            <i class="fas fa-download"></i> Descargar Plantilla
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Safety Alerts -->
+                <div class="alert alert-warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <strong>Alerta:</strong> 3 productos próximos a vencer en los próximos 30 días
+                </div>
+
+                <!-- Incident Reporting -->
+                <div class="form-section">
+                    <h3>Reporte de Incidentes</h3>
+                    <form id="incidentForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="incidentDate">Fecha del Incidente</label>
+                                <input type="datetime-local" id="incidentDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="incidentType">Tipo de Incidente</label>
+                                <select id="incidentType" required>
+                                    <option value="">Seleccionar...</option>
+                                    <option value="spill">Derrame</option>
+                                    <option value="exposure">Exposición</option>
+                                    <option value="fire">Incendio</option>
+                                    <option value="leak">Fuga</option>
+                                    <option value="other">Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="severity">Severidad</label>
+                                <select id="severity" required>
+                                    <option value="low">Baja</option>
+                                    <option value="medium">Media</option>
+                                    <option value="high">Alta</option>
+                                    <option value="critical">Crítica</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="incidentDescription">Descripción</label>
+                            <textarea id="incidentDescription" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger">
+                            <i class="fas fa-exclamation-circle"></i> Reportar Incidente
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Emergency Contacts -->
+                <h3>Contactos de Emergencia</h3>
+                <div class="dashboard-grid">
+                    <div class="stat-card">
+                        <div class="stat-label"><i class="fas fa-phone"></i> Emergencias</div>
+                        <div class="stat-number">911</div>
+                    </div>
+                    <div class="stat-card warning">
+                        <div class="stat-label"><i class="fas fa-hospital"></i> Hospital</div>
+                        <div class="stat-number">555-0123</div>
+                    </div>
+                    <div class="stat-card danger">
+                        <div class="stat-label"><i class="fas fa-fire-extinguisher"></i> Bomberos</div>
+                        <div class="stat-number">555-0456</div>
+                    </div>
+                    <div class="stat-card success">
+                        <div class="stat-label"><i class="fas fa-user-md"></i> Médico Toxicólogo</div>
+                        <div class="stat-number">555-0789</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reports Tab -->
+            <div class="tab-content" id="reports">
+                <h2>Reportes y Estadísticas</h2>
+                
+                <!-- Report Generation -->
+                <div class="form-section">
+                    <h3>Generar Reporte</h3>
+                    <form id="reportForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="reportType">Tipo de Reporte</label>
+                                <select id="reportType" required>
+                                    <option value="">Seleccionar...</option>
+                                    <option value="inventory">Inventario Completo</option>
+                                    <option value="expiry">Productos por Vencer</option>
+                                    <option value="low-stock">Stock Bajo</option>
+                                    <option value="movements">Movimientos del Mes</option>
+                                    <option value="incidents">Incidentes</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="reportFormat">Formato</label>
+                                <select id="reportFormat" required>
+                                    <option value="pdf">PDF</option>
+                                    <option value="excel">Excel</option>
+                                    <option value="csv">CSV</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="startDate">Fecha Inicio</label>
+                                <input type="date" id="startDate">
+                            </div>
+                            <div class="form-group">
+                                <label for="endDate">Fecha Fin</label>
+                                <input type="date" id="endDate">
+                            </div>
+                        </div>
+                        <div class="btn-group">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-file-download"></i> Generar Reporte
+                            </button>
+                            <button type="button" class="btn btn-success">
+                                <i class="fas fa-envelope"></i> Enviar por Email
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Charts Section -->
+                <h3>Estadísticas</h3>
+                <div class="dashboard-grid">
+                    <div class="chart-container">
+                        <div class="chart-placeholder">
+                            <i class="fas fa-chart-line fa-2x"></i>
+                            <p>Tendencia de Consumo</p>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div class="chart-placeholder">
+                            <i class="fas fa-chart-bar fa-2x"></i>
+                            <p>Top 10 Productos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Statistics -->
+                <h3>Resumen del Período</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Métrica</th>
+                                <th>Valor Actual</th>
+                                <th>Período Anterior</th>
+                                <th>Cambio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Total de Productos</td>
+                                <td>247</td>
+                                <td>235</td>
+                                <td style="color: var(--success-color)">+5.1%</td>
+                            </tr>
+                            <tr>
+                                <td>Valor del Inventario</td>
+                                <td>$125,430</td>
+                                <td>$118,200</td>
+                                <td style="color: var(--success-color)">+6.1%</td>
+                            </tr>
+                            <tr>
+                                <td>Productos Vencidos</td>
+                                <td>12</td>
+                                <td>8</td>
+                                <td style="color: var(--danger-color)">+50%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Alerts Tab -->
+            <div class="tab-content" id="alerts">
+                <h2>Sistema de Alertas</h2>
+                
+                <!-- Active Alerts -->
+                <div class="form-section">
+                    <h3>Alertas Activas</h3>
+                    
+                    <div class="alert alert-danger">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <strong>Crítico:</strong> Ácido Nítrico (ID: 005) - Vence en 7 días
+                    </div>
+                    
+                    <div class="alert alert-warning">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <strong>Advertencia:</strong> 5 productos con stock por debajo del mínimo
+                    </div>
+                    
+                    <div class="alert alert-warning">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <strong>Advertencia:</strong> Temperatura del Almacén B por encima de lo recomendado
+                    </div>
+                </div>
+
+                <!-- Alert Configuration -->
+                <div class="form-section">
+                    <h3>Configuración de Alertas</h3>
+                    <form id="alertConfigForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="alertType">Tipo de Alerta</label>
+                                <select id="alertType">
+                                    <option value="expiry">Vencimiento</option>
+                                    <option value="stock">Stock Bajo</option>
+                                    <option value="temperature">Temperatura</option>
+                                    <option value="security">Seguridad</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="alertThreshold">Umbral (días)</label>
+                                <input type="number" id="alertThreshold" value="30" min="1">
+                            </div>
+                            <div class="form-group">
+                                <label for="notificationEmail">Email de Notificación</label>
+                                <input type="email" id="notificationEmail" placeholder="admin@empresa.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="alertFrequency">Frecuencia</label>
+                                <select id="alertFrequency">
+                                    <option value="daily">Diario</option>
+                                    <option value="weekly">Semanal</option>
+                                    <option value="monthly">Mensual</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Guardar Configuración
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Alert History -->
+                <h3>Historial de Alertas</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Tipo</th>
+                                <th>Descripción</th>
+                                <th>Estado</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2024-01-15 09:00</td>
+                                <td>Vencimiento</td>
+                                <td>Hidróxido de Potasio vence en 15 días</td>
+                                <td><span class="status-badge status-warning">Activa</span></td>
+                                <td><button class="btn btn-small btn-primary">Gestionar</button></td>
+                            </tr>
+                            <tr>
+                                <td>2024-01-14 14:30</td>
+                                <td>Stock Bajo</td>
+                                <td>Cloroformo con stock crítico</td>
+                                <td><span class="status-badge status-success">Resuelta</span></td>
+                                <td><button class="btn btn-small btn-primary">Ver</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="editModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Editar Producto</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <!-- Form content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

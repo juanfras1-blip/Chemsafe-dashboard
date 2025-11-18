@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Optimización de Rendimiento - ChemSafe</title>
+    
+    <!-- Preload recursos críticos -->
+    <link rel='preload' href='css/styles.css' as='style'>
+    <link rel='preload' href='js/dashboard.js' as='script'>
+    
+    <!-- DNS prefetch para recursos externos -->
+    <link rel='dns-prefetch' href='//cdnjs.cloudflare.com'>
+    <link rel='dns-prefetch' href='//fonts.googleapis.com'>
+    
+    <!-- Cache Control -->
+    <meta http-equiv='Cache-Control' content='public, max-age=31536000'>
+    
+    <!-- PWA manifest -->
+    <link rel='manifest' href='manifest.json'>
+    <meta name='theme-color' content='#2c3e50'>
+    
+    <!-- SEO y Redes Sociales -->
+    <meta name='description' content='Dashboard profesional para gestión de almacén de productos químicos'>
+    <meta name='keywords' content='químicos, almacen, seguridad, dashboard, gestión'>
+    <meta property='og:title' content='ChemSafe - Dashboard Gestión Química'>
+    <meta property='og:description' content='Sistema completo para gestión segura de productos químicos'>
+    <meta property='og:type' content='website'>
+    
+    <!-- Favicon y App Icons -->
+    <link rel='icon' type='image/x-icon' href='favicon.ico'>
+    <link rel='apple-touch-icon' sizes='180x180' href='apple-touch-icon.png'>
+    
+    <link rel='stylesheet' href='css/styles.css'>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Contenido principal -->
+    <script src='js/dashboard.js'></script>
+    
+    <!-- Service Worker para PWA -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+    </script>
+</body>
+</html>
